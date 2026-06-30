@@ -1,0 +1,46 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Select Source Entity",
+        "description": "Select the entity whose attribute you want to track.",
+        "data": {
+          "source_entity": "Source Entity"
+        }
+      },
+      "attribute": {
+        "title": "Configure Sensor",
+        "description": "Choose the attribute and set up the sensor options.",
+        "data": {
+          "attribute": "Attribute",
+          "name": "Name",
+          "unit_of_measurement": "Unit of Measurement",
+          "device_class": "Device Class",
+          "state_class": "State Class",
+          "icon": "Icon",
+          "multiplier": "Multiplier (optional)",
+          "round_precision": "Round Precision (optional)",
+          "force_update": "Force Update"
+        }
+      }
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Configure Options",
+        "description": "Update the helper sensor settings.",
+        "data": {
+          "name": "Name",
+          "unit_of_measurement": "Unit of Measurement",
+          "device_class": "Device Class",
+          "state_class": "State Class",
+          "icon": "Icon",
+          "multiplier": "Multiplier (optional)",
+          "round_precision": "Round Precision (optional)",
+          "force_update": "Force Update"
+        }
+      }
+    }
+  }
+}
